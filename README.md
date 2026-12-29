@@ -2,6 +2,20 @@
 
 Upload PDFs and ask questions about them in a Streamlit chat. A LangChain agent can search across the documents, retrieve relevant passages, and use them to answer follow-up questions. For example, upload two course outlines and ask, “Which modules cover data visualization?” Then ask, “What tools do those modules use?”
 
+## App walkthrough
+
+**1. Upload your PDFs.** Click **Upload** and select the documents you want to ask about. In this example, the document is a résumé.
+
+![PDF selection screen with the Upload button](docs/images/upload-pdfs.png)
+
+**2. Ask a question.** Once indexing finishes, type a question in the chat box and press Enter. For the résumé, try “Can you tell me the AI projects I have built?”
+
+![Chat input ready for a question about the uploaded documents](docs/images/ask-a-question.png)
+
+**3. Read the answer and follow up.** In the example below, the agent identifies an inventory optimization project from the résumé. You can continue in the same chat with a question such as “Which technologies did I use for that project?”
+
+![Résumé conversation showing the question about AI projects and the answer describing an inventory optimization platform](docs/images/resume-answer.png)
+
 ## What you need
 
 - Python 3.12 and Git.
