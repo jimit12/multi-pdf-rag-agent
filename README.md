@@ -57,8 +57,8 @@ Start Streamlit from the repository root:
 
 | Terminal | Command |
 | --- | --- |
-| Windows PowerShell | `.\.venv\Scripts\python.exe -m streamlit run 5_RAG_Agent_Final.py` |
-| macOS or Linux | `./.venv/bin/python -m streamlit run 5_RAG_Agent_Final.py` |
+| Windows PowerShell | `.\.venv\Scripts\python.exe -m streamlit run RAG_Agent_Final.py` |
+| macOS or Linux | `./.venv/bin/python -m streamlit run RAG_Agent_Final.py` |
 
 Open the local URL printed in the terminal. Select your PDFs together in the uploader. When indexing finishes, the chat input appears.
 
